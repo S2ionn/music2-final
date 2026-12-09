@@ -53,6 +53,25 @@ mark{background:var(--hl);color:inherit;padding:0 2px;border-radius:3px}
 b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
 .ans{border:1px solid #888;padding:6px 10px;margin:6px 0 12px}
 .ans .al{font-weight:700;margin:0 0 2px}
+.ki{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 12px}
+.ki .kh{grid-column:1/-1;margin:0;font-size:14px;font-weight:700;color:#333}
+.kc{border:1px solid #ddd;border-top:4px solid;border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.5}
+.kc>b{display:block;font-size:17px;margin:0 0 3px}
+.kc.r{border-top-color:#ca3525}.kc.r>b{color:#ca3525}
+.kc.n{border-top-color:#0654a3}.kc.n>b{color:#0654a3}
+.kc.g{border-top-color:#397128}.kc.g>b{color:#397128}
+.cs{border:1px solid #bbb;border-radius:8px;overflow:hidden;font-size:14.5px;margin:6px 0}
+.cs-h,.cs-r{display:grid;grid-template-columns:96px repeat(3,1fr)}
+.cs-h span{background:#f2f2f2;font-weight:700;padding:6px 10px;border-bottom:1px solid #bbb;position:relative}
+.cs-h span+span+span::before{content:'▶';position:absolute;left:-7px;top:50%;transform:translateY(-50%);font-size:10px;color:#999}
+.cs-r+.cs-r{border-top:1px solid #ccc}
+.cs-l{font-weight:700;padding:8px 10px;display:flex;align-items:center}
+.cs-r ul{list-style:none;margin:0;padding:8px 10px;border-left:1px solid #e3e3e3}
+.cs-r li{margin:0 0 4px;padding-left:10px;position:relative;line-height:1.45}
+.cs-r li::before{content:'';position:absolute;left:0;top:.6em;width:4px;height:4px;border-radius:50%;background:#888}
+.cs-r.k1{background:#fbf3f5}.cs-r.k1 .cs-l{background:var(--l1)}
+.cs-r.k2{background:#fbf7f0}.cs-r.k2 .cs-l{background:var(--l2)}
+.cs-r.k3{background:#f4f8f3}.cs-r.k3 .cs-l{background:var(--l3)}
 @media (max-width:640px){
  body{font-size:16px;line-height:1.65}
  .bar{top:auto;bottom:0;height:52px;border-bottom:0;border-top:1px solid #ccc;padding:0 8px calc(env(safe-area-inset-bottom) * .5)}
@@ -79,6 +98,18 @@ b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
  .st td.n[data-l]::before{display:none}
  .tbl:not(.st) table{display:block;overflow-x:auto;touch-action:pan-x pan-y}
  img{max-height:none}
+ .ki{grid-template-columns:1fr;gap:6px}
+ .kc{display:flex;gap:10px;align-items:baseline;border-top:1px solid #ddd!important;border-left:4px solid}
+ .kc>b{flex:0 0 74px;font-size:15px;margin:0}
+ .kc.r{border-left-color:#ca3525}.kc.n{border-left-color:#0654a3}.kc.g{border-left-color:#397128}
+ .cs{font-size:13px}
+ .cs-h,.cs-r{grid-template-columns:repeat(3,1fr)}
+ .cs-h .cs-e{display:none}
+ .cs-h span{padding:5px 6px;text-align:center;font-size:13px}
+ .cs-l{grid-column:1/-1;padding:4px 8px;font-size:14px}
+ .cs-r ul{padding:6px 6px}
+ .cs-r ul:nth-child(2){border-left:0}
+ .cs-r li{padding-left:8px;margin-bottom:5px}
 }
 @media print{
  html,body{height:auto;overflow:visible}
@@ -90,7 +121,8 @@ b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
  body{font-size:12.5px}
  h3,h4,mark,th,td.n,.crumb span,.toc .t1{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  h3,h4{break-after:avoid}
- img,tr,.ans{break-inside:avoid}
+ img,tr,.ans,.cs-r,.kc{break-inside:avoid}
+ .cs-l,.cs-h span,.cs-r{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  img{max-height:120mm}
 }
 
@@ -222,17 +254,16 @@ b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
 <p>추구하는 인간상: 자기주도적인 사람, 창의적인 사람, 교양 있는 사람, 더불어 사는 사람</p>
 </section></div></div>
 <div class="pg" id="pg9"><div class="in"><div class="crumb"><span class="c1">1. 교육과정</span><span class="c2">(3) 내용 체계와 음악 요소</span></div><section><h3>1) 연주 내용 체계</h3>
-<p class="sub">핵심 아이디어</p>
-<ul>
-<li>음악은 고유한 방식과 원리에 따라 인간의 느낌, 생각, 경험을 다양한 <b class="r">소리의 어울림</b>으로 표현한 것이다.</li>
-<li>개인적 혹은 협력적 음악 연주는 인간의 감수성과 사회·문화적 배경에 따라 다양한 <b class="n">행위 과정</b>으로 나타난다.</li>
-<li>인간은 생활 속에서 다양한 음악 매체와 표현 방법을 활용하여 함께 경험하며 <b class="g">소통</b>한다.</li>
-</ul>
-<div class="tbl st"><table><tr><th>범주</th><th>3~4학년</th><th>5~6학년</th><th>중 1~3학년</th></tr>
-<tr><td data-l="범주" class="n">지식·이해</td><td data-l="3~4학년"><ul class="cl"><li>생활 속의 음악</li><li><mark>기초적인 음악 요소</mark></li><li>자세와 주법</li><li>느낌, 여러 소리</li></ul></td><td data-l="5~6학년"><ul class="cl"><li>간단한 악곡의 연주 형태</li><li>음악 요소</li><li>주법과 표현 기법</li><li>어울림, 여러 악기</li></ul></td><td data-l="중 1~3학년"><ul class="cl"><li>다양한 음악의 연주 형태</li><li>음악 요소, 음악적 특징</li><li>다양한 주법과 표현 기법</li><li>소리의 상호작용</li></ul></td></tr>
-<tr><td data-l="범주" class="n">과정·기능</td><td data-l="3~4학년"><ul class="cl"><li>노래 부르거나 악기 연주하기</li><li>신체로 표현하고 놀이하기</li><li>발표하고 이야기하기</li></ul></td><td data-l="5~6학년"><ul class="cl"><li>노래 부르거나 악기 연주하기</li><li>다양한 방법으로 표현하기</li><li>발표하고 돌아보기</li></ul></td><td data-l="중 1~3학년"><ul class="cl"><li>노래와 악기 연주 향상하기</li><li>매체를 활용하여 표현하기</li><li>발표하고 평하기</li></ul></td></tr>
-<tr><td data-l="범주" class="n">가치·태도</td><td data-l="3~4학년"><ul class="cl"><li>연주를 즐기는 태도</li><li>연주에 대한 관심</li></ul></td><td data-l="5~6학년"><ul class="cl"><li>음악으로 함께하는 태도</li><li>연주 준비와 참여</li></ul></td><td data-l="중 1~3학년"><ul class="cl"><li>음악으로 협력하는 태도</li><li>연주 문화 인식과 참여</li></ul></td></tr>
-</table></div>
+<div class="ki"><p class="kh">핵심 아이디어</p>
+<div class="kc r"><b>소리의 어울림</b><span>음악은 고유한 방식과 원리에 따라 인간의 느낌, 생각, 경험을 다양한 <b class="r">소리의 어울림</b>으로 표현한 것이다.</span></div>
+<div class="kc n"><b>행위 과정</b><span>개인적 혹은 협력적 음악 연주는 인간의 감수성과 사회·문화적 배경에 따라 다양한 <b class="n">행위 과정</b>으로 나타난다.</span></div>
+<div class="kc g"><b>소통</b><span>인간은 생활 속에서 다양한 음악 매체와 표현 방법을 활용하여 함께 경험하며 <b class="g">소통</b>한다.</span></div>
+</div>
+<div class="cs"><div class="cs-h"><span class="cs-e">범주</span><span>3~4학년</span><span>5~6학년</span><span>중 1~3학년</span></div>
+<div class="cs-r k1"><div class="cs-l">지식·이해</div><ul><li>생활 속의 음악</li><li><mark>기초적인 음악 요소</mark></li><li>자세와 주법</li><li>느낌, 여러 소리</li></ul><ul><li>간단한 악곡의 연주 형태</li><li>음악 요소</li><li>주법과 표현 기법</li><li>어울림, 여러 악기</li></ul><ul><li>다양한 음악의 연주 형태</li><li>음악 요소, 음악적 특징</li><li>다양한 주법과 표현 기법</li><li>소리의 상호작용</li></ul></div>
+<div class="cs-r k2"><div class="cs-l">과정·기능</div><ul><li>노래 부르거나 악기 연주하기</li><li>신체로 표현하고 놀이하기</li><li>발표하고 이야기하기</li></ul><ul><li>노래 부르거나 악기 연주하기</li><li>다양한 방법으로 표현하기</li><li>발표하고 돌아보기</li></ul><ul><li>노래와 악기 연주 향상하기</li><li>매체를 활용하여 표현하기</li><li>발표하고 평하기</li></ul></div>
+<div class="cs-r k3"><div class="cs-l">가치·태도</div><ul><li>연주를 즐기는 태도</li><li>연주에 대한 관심</li></ul><ul><li>음악으로 함께하는 태도</li><li>연주 준비와 참여</li></ul><ul><li>음악으로 협력하는 태도</li><li>연주 문화 인식과 참여</li></ul></div>
+</div>
 </section></div></div>
 <div class="pg" id="pg10"><div class="in"><div class="crumb"><span class="c1">1. 교육과정</span><span class="c2">(3) 내용 체계와 음악 요소</span></div><section><h3>2) 감상 내용 체계</h3>
 <p class="sub">핵심 아이디어</p>
