@@ -53,25 +53,17 @@ mark{background:var(--hl);color:inherit;padding:0 2px;border-radius:3px}
 b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
 .ans{border:1px solid #888;padding:6px 10px;margin:6px 0 12px}
 .ans .al{font-weight:700;margin:0 0 2px}
-.ki{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 12px}
-.ki .kh{grid-column:1/-1;margin:0;font-size:14px;font-weight:700;color:#333}
-.kc{border:1px solid #ddd;border-top:4px solid;border-radius:8px;padding:8px 10px;font-size:14px;line-height:1.5}
-.kc>b{display:block;font-size:17px;margin:0 0 3px}
-.kc.r{border-top-color:#ca3525}.kc.r>b{color:#ca3525}
-.kc.n{border-top-color:#0654a3}.kc.n>b{color:#0654a3}
-.kc.g{border-top-color:#397128}.kc.g>b{color:#397128}
-.cs{border:1px solid #bbb;border-radius:8px;overflow:hidden;font-size:14.5px;margin:6px 0}
+.ki{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #999;border-right:0;margin:6px 0 10px}
+.ki .kh{grid-column:1/-1;margin:0;padding:3px 8px;background:var(--l4);font-weight:700;font-size:14.5px;border-right:1px solid #999;border-bottom:1px solid #999}
+.kc{padding:6px 8px;font-size:14.5px;border-right:1px solid #999}
+.kc>b{display:block;font-size:16px}
+.kc.r>b{color:#ca3525}.kc.n>b{color:#0654a3}.kc.g>b{color:#397128}
+.cs{border:1px solid #999;border-right:0;border-bottom:0;font-size:14.5px;margin:6px 0}
 .cs-h,.cs-r{display:grid;grid-template-columns:96px repeat(3,1fr)}
-.cs-h span{background:#f2f2f2;font-weight:700;padding:6px 10px;border-bottom:1px solid #bbb;position:relative}
-.cs-h span+span+span::before{content:'▶';position:absolute;left:-7px;top:50%;transform:translateY(-50%);font-size:10px;color:#999}
-.cs-r+.cs-r{border-top:1px solid #ccc}
-.cs-l{font-weight:700;padding:8px 10px;display:flex;align-items:center}
-.cs-r ul{list-style:none;margin:0;padding:8px 10px;border-left:1px solid #e3e3e3}
-.cs-r li{margin:0 0 4px;padding-left:10px;position:relative;line-height:1.45}
-.cs-r li::before{content:'';position:absolute;left:0;top:.6em;width:4px;height:4px;border-radius:50%;background:#888}
-.cs-r.k1{background:#fbf3f5}.cs-r.k1 .cs-l{background:var(--l1)}
-.cs-r.k2{background:#fbf7f0}.cs-r.k2 .cs-l{background:var(--l2)}
-.cs-r.k3{background:#f4f8f3}.cs-r.k3 .cs-l{background:var(--l3)}
+.cs-h span,.cs-l,.cs-r ul{border-right:1px solid #999;border-bottom:1px solid #999}
+.cs-h span{background:var(--l4);font-weight:700;padding:4px 7px}
+.cs-l{background:var(--l5);font-weight:700;padding:4px 7px}
+.cs-r ul{margin:0;padding:4px 7px 4px 23px}
 @media (max-width:640px){
  body{font-size:16px;line-height:1.65}
  .bar{top:auto;bottom:0;height:52px;border-bottom:0;border-top:1px solid #ccc;padding:0 8px calc(env(safe-area-inset-bottom) * .5)}
@@ -98,18 +90,16 @@ b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
  .st td.n[data-l]::before{display:none}
  .tbl:not(.st) table{display:block;overflow-x:auto;touch-action:pan-x pan-y}
  img{max-height:none}
- .ki{grid-template-columns:1fr;gap:6px}
- .kc{display:flex;gap:10px;align-items:baseline;border-top:1px solid #ddd!important;border-left:4px solid}
- .kc>b{flex:0 0 74px;font-size:15px;margin:0}
- .kc.r{border-left-color:#ca3525}.kc.n{border-left-color:#0654a3}.kc.g{border-left-color:#397128}
- .cs{font-size:13px}
+ .ki{grid-template-columns:1fr}
+ .kc{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid #999}
+ .kc:last-child{border-bottom:0}
+ .kc>b{flex:0 0 72px;font-size:15px}
+ .cs{font-size:13.5px}
  .cs-h,.cs-r{grid-template-columns:repeat(3,1fr)}
  .cs-h .cs-e{display:none}
- .cs-h span{padding:5px 6px;text-align:center;font-size:13px}
- .cs-l{grid-column:1/-1;padding:4px 8px;font-size:14px}
- .cs-r ul{padding:6px 6px}
- .cs-r ul:nth-child(2){border-left:0}
- .cs-r li{padding-left:8px;margin-bottom:5px}
+ .cs-h span{padding:3px 6px;font-size:13.5px}
+ .cs-l{grid-column:1/-1;padding:3px 6px;font-size:14px}
+ .cs-r ul{padding:4px 4px 4px 18px}
 }
 @media print{
  html,body{height:auto;overflow:visible}
@@ -122,7 +112,7 @@ b.r{color:#ca3525} b.n{color:#0654a3} b.g{color:#397128}
  h3,h4,mark,th,td.n,.crumb span,.toc .t1{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  h3,h4{break-after:avoid}
  img,tr,.ans,.cs-r,.kc{break-inside:avoid}
- .cs-l,.cs-h span,.cs-r{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .cs-l,.cs-h span,.ki .kh{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  img{max-height:120mm}
 }
 
